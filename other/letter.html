@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>eclipse-letter</title>
+
+	<link rel="stylesheet" href="./letter.css" >
+	 <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script> 
+    <script src="./letter.js" defer></script>
+</head>
+<body>
+		<div id="interactive-background">
+	        <div id="gif-mosaic-layer"></div>
+	        <div id="box-layer"></div>
+    	</div>
+
+    	<div class="size-controls">
+	        <button id="size-up-btn">+</button>
+	        <button id="size-down-btn">-</button>
+	        <button id="reset-size-btn">reset</button>
+    	</div>
+
+	<div class="input-container">
+		<input id="addressee" type="text" placeholder="뽀야미에게">
+		<div class="info-display">
+	    <p class="letterbody01" id="selected-date"></p>
+	    <p class="letterbody02" id="selected-name"></p>
+	    </div>
+
+		<input id="body" type="text" placeholder="보러가자">
+
+		<input id="sender" type="text" placeholder="낯선고양이가">
+	</div>
+
+	<div class="wrap-letter white">
+	</div>
+	  <div class="cap-game-wrap">
+		<div id="mini-game-section" style="margin-top: 30px; text-align: center;">
+	            <p class="game-title">순서 맞추기</p>
+	            <p class="game-how">순서: [달] - [태양] - [지구] (키보드 1, 2, 3으로 맞추세요)
+	            </p>
+
+	            <div id="game-images" style="display: flex; justify-content: center; gap: 20px;">
+	            	 <div id="planet-container" style="display: flex; justify-content: center; gap: 20px;">
+		                <div id="moon-img" class="game-planet planet-default"  data-planet="1"></div>
+		                <div id="sun-img" class="game-planet planet-default"  data-planet="2"></div>
+		                <div id="earth-img" class="game-planet planet-default"  data-planet="3"></div>
+		            </div>
+	            </div>
+	            <p id="game-message" style="color: yellow; margin-top: 20px; font-size: 1.2rem;"></p>
+	    </div>
+	     <button id="capture-button"  disabled>
+            편지 저장하기
+        </button>
+	  </div>
+	   
+    </div>
+
+	<div class="l-add white" id="monitor1" style="font-size: 2rem;"></div>
+	<div class="l-send white" id="monitor2" style="font-size: 2rem;"></div>
+	<div class="l-body white" id="monitor3" style="font-size: 2rem;"></div>
+
+<div class="button-wrapper">
+			<a href="../index.html" class="back-button">돌아가기</a>
+		</div>
+
+</body>
+</html>
